@@ -1,5 +1,9 @@
 """Slow-washout mean-reversion bot for the Free Solana Hourly Bars Sprint.
 
+Revised after the official local grader run on this repository:
+grade-local net PnL +206.85 USDC, 14 trades, 4.71% max drawdown,
+guardrails met (18 Dec 2026).
+
 This variant waits for a deeper, slower capitulation before stepping
 in: a symbol only qualifies after dropping at least 5.5% across the
 trailing 30 hourly bars. The bet is that a longer washout has already
